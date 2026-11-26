@@ -206,7 +206,7 @@
             Official LIC Important Links &amp; Customer Portals
           </h1>
           <p class="text-base sm:text-lg text-blue-100 max-w-3xl mx-auto leading-relaxed mb-8">
-            Access certified Life Insurance Corporation of India (LIC) web services for policy loan repayments, renewal premiums, claim status tracking, policy downloads, and instant WhatsApp support.
+            Access certified Life Insurance Corporation of India (LIC) web services for ANANDA &amp; OMO login, Aadhaar Offline eKYC, Pre &amp; Post policy eNACH validation, policy loan repayments, renewal premiums, and claim tracking.
           </p>
 
           <!-- Search Bar for Links -->
@@ -217,7 +217,7 @@
             <input
               type="text"
               id="links-search-input"
-              placeholder="Search links (e.g. loan, pay premium, claim, app, pan, forms)..."
+              placeholder="Search links (e.g. ananda, enach, ekyc, aadhaar, loan, pay premium, claim)..."
               class="w-full pl-11 pr-4 py-3.5 rounded-2xl bg-white/10 backdrop-blur-md border border-brand-gold/40 text-white placeholder-blue-200/70 focus:outline-none focus:ring-2 focus:ring-brand-gold text-sm sm:text-base shadow-lg"
             />
           </div>
@@ -291,7 +291,14 @@
               data-link-filter="all"
               class="lic-filter-btn active px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-brand-navy text-brand-gold border border-brand-gold shadow-sm"
             >
-              All Links &amp; Apps (13)
+              All Links &amp; Apps (17)
+            </button>
+            <button
+              type="button"
+              data-link-filter="ananda"
+              class="lic-filter-btn px-4 py-2 rounded-xl text-sm font-medium transition-all bg-brand-purewhite dark:bg-slate-900 text-brand-text dark:text-gray-200 border border-brand-border dark:border-slate-800 hover:border-brand-gold"
+            >
+              ANANDA, eKYC &amp; eNACH (4)
             </button>
             <button
               type="button"
@@ -323,8 +330,148 @@
             </button>
           </div>
 
-          <!-- Links Grid (13 Items) -->
+          <!-- Links Grid (17 Items) -->
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="lic-links-grid">
+            <!-- NEW 1: ANANDA and OMO LOGIN Link - NavAnanda App (Web Version) -->
+            <div class="lic-link-card bg-brand-purewhite dark:bg-slate-900 border-2 border-brand-gold/70 dark:border-brand-gold/50 rounded-2xl p-6 flex flex-col justify-between card-hover shadow-md relative overflow-hidden" data-category="ananda">
+              <div class="absolute top-0 right-0 bg-brand-gold text-brand-midnight text-[10px] font-extrabold uppercase tracking-widest px-3 py-1 rounded-bl-xl shadow-xs">
+                Important for Us &amp; Agents
+              </div>
+              <div>
+                <div class="flex items-start justify-between mb-4">
+                  <div class="w-12 h-12 rounded-xl bg-brand-gold/15 text-brand-gold flex items-center justify-center">
+                    <i data-lucide="laptop" class="w-6 h-6"></i>
+                  </div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-brand-navy/10 dark:bg-blue-500/20 text-brand-navy dark:text-blue-300 mr-28">
+                    ANANDA &amp; OMO Login
+                  </span>
+                </div>
+                <h3 class="font-heading font-bold text-lg text-brand-text dark:text-gray-100 mb-1.5">
+                  1. ANANDA &amp; OMO Login — NavAnanda App (Web Version)
+                </h3>
+                <p class="text-xs font-mono text-brand-gold dark:text-brand-softgold mb-2.5 break-all">
+                  https://nav-ananda.licindia.in
+                </p>
+                <p class="text-sm text-brand-muted dark:text-gray-400 leading-relaxed mb-6">
+                  Official LIC NavAnanda (Web Version) &amp; OMO Login portal for advisors, agents, and online paperless new policy onboarding.
+                </p>
+              </div>
+              <a
+                href="https://nav-ananda.licindia.in"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-lg bg-brand-navy hover:bg-slate-800 text-brand-gold font-bold text-sm transition-all shadow-sm group border border-brand-gold/30"
+              >
+                <span>Open NavAnanda Web App</span>
+                <i data-lucide="external-link" class="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+              </a>
+            </div>
+
+            <!-- NEW 2: Link to Download AADHAAR OFFLINE EKYC -->
+            <div class="lic-link-card bg-brand-purewhite dark:bg-slate-900 border-2 border-brand-gold/60 dark:border-brand-gold/40 rounded-2xl p-6 flex flex-col justify-between card-hover shadow-md relative overflow-hidden" data-category="ananda claims">
+              <div class="absolute top-0 right-0 bg-brand-gold text-brand-midnight text-[10px] font-extrabold uppercase tracking-widest px-3 py-1 rounded-bl-xl shadow-xs">
+                UIDAI Official eKYC
+              </div>
+              <div>
+                <div class="flex items-start justify-between mb-4">
+                  <div class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+                    <i data-lucide="file-key-2" class="w-6 h-6"></i>
+                  </div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 mr-24">
+                    Aadhaar Offline eKYC
+                  </span>
+                </div>
+                <h3 class="font-heading font-bold text-lg text-brand-text dark:text-gray-100 mb-1.5">
+                  2. Download Aadhaar Offline eKYC
+                </h3>
+                <p class="text-xs font-mono text-brand-gold dark:text-brand-softgold mb-2.5 break-all">
+                  https://myaadhaar.uidai.gov.in/offline-ekyc
+                </p>
+                <p class="text-sm text-brand-muted dark:text-gray-400 leading-relaxed mb-6">
+                  Official UIDAI myAadhaar portal link to download your Aadhaar Offline eKYC ZIP/XML file required for ANANDA paperless digital proposal KYC verification.
+                </p>
+              </div>
+              <a
+                href="https://myaadhaar.uidai.gov.in/offline-ekyc"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-lg bg-brand-navy hover:bg-slate-800 text-brand-gold font-bold text-sm transition-all shadow-sm group border border-brand-gold/30"
+              >
+                <span>Download Aadhaar Offline eKYC</span>
+                <i data-lucide="external-link" class="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+              </a>
+            </div>
+
+            <!-- NEW 3A: Pre completion ENACH validation link for 1 instalment in Monthly mode -->
+            <div class="lic-link-card bg-brand-purewhite dark:bg-slate-900 border-2 border-brand-gold/60 dark:border-brand-gold/40 rounded-2xl p-6 flex flex-col justify-between card-hover shadow-md relative overflow-hidden" data-category="ananda payment">
+              <div class="absolute top-0 right-0 bg-brand-gold text-brand-midnight text-[10px] font-extrabold uppercase tracking-widest px-3 py-1 rounded-bl-xl shadow-xs">
+                Pre-Completion eNACH
+              </div>
+              <div>
+                <div class="flex items-start justify-between mb-4">
+                  <div class="w-12 h-12 rounded-xl bg-amber-500/15 text-amber-600 dark:text-brand-gold flex items-center justify-center">
+                    <i data-lucide="landmark" class="w-6 h-6"></i>
+                  </div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-amber-500/10 text-amber-700 dark:text-brand-gold mr-28">
+                    1 Instalment • Monthly
+                  </span>
+                </div>
+                <h3 class="font-heading font-bold text-lg text-brand-text dark:text-gray-100 mb-1.5">
+                  3. Pre-Completion eNACH Validation (1 Instalment Monthly Mode)
+                </h3>
+                <p class="text-xs font-mono text-brand-gold dark:text-brand-softgold mb-2.5 break-all">
+                  https://enach.licindia.in/nachproposalclient/
+                </p>
+                <p class="text-sm text-brand-muted dark:text-gray-400 leading-relaxed mb-6">
+                  Pre-completion eNACH validation link for 1 instalment in Monthly mode. Validate your digital NACH bank mandate prior to proposal completion.
+                </p>
+              </div>
+              <a
+                href="https://enach.licindia.in/nachproposalclient/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-lg bg-brand-navy hover:bg-slate-800 text-brand-gold font-bold text-sm transition-all shadow-sm group border border-brand-gold/30"
+              >
+                <span>Pre-Completion eNACH Validation</span>
+                <i data-lucide="external-link" class="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+              </a>
+            </div>
+
+            <!-- NEW 3B: Post Policy Completion - eNACH Validation -->
+            <div class="lic-link-card bg-brand-purewhite dark:bg-slate-900 border-2 border-brand-gold/60 dark:border-brand-gold/40 rounded-2xl p-6 flex flex-col justify-between card-hover shadow-md relative overflow-hidden" data-category="ananda payment">
+              <div class="absolute top-0 right-0 bg-brand-gold text-brand-midnight text-[10px] font-extrabold uppercase tracking-widest px-3 py-1 rounded-bl-xl shadow-xs">
+                Post-Policy eNACH
+              </div>
+              <div>
+                <div class="flex items-start justify-between mb-4">
+                  <div class="w-12 h-12 rounded-xl bg-blue-500/15 text-blue-600 dark:text-blue-400 flex items-center justify-center">
+                    <i data-lucide="badge-check" class="w-6 h-6"></i>
+                  </div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-blue-500/10 text-blue-700 dark:text-blue-300 mr-28">
+                    Completed Policies
+                  </span>
+                </div>
+                <h3 class="font-heading font-bold text-lg text-brand-text dark:text-gray-100 mb-1.5">
+                  Post Policy Completion — eNACH Validation
+                </h3>
+                <p class="text-xs font-mono text-brand-gold dark:text-brand-softgold mb-2.5 break-all">
+                  https://enach.licindia.in/LICNACHClient/
+                </p>
+                <p class="text-sm text-brand-muted dark:text-gray-400 leading-relaxed mb-6">
+                  Official LIC eNACH validation portal for post-policy completion. Register and validate auto-debit eNACH mandate on existing active policies.
+                </p>
+              </div>
+              <a
+                href="https://enach.licindia.in/LICNACHClient/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-lg bg-brand-navy hover:bg-slate-800 text-brand-gold font-bold text-sm transition-all shadow-sm group border border-brand-gold/30"
+              >
+                <span>Post-Policy eNACH Validation</span>
+                <i data-lucide="external-link" class="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+              </a>
+            </div>
+
             <!-- Official LIC Customer Super App -->
             <div class="lic-link-card bg-brand-purewhite dark:bg-slate-900 border-2 border-brand-gold/60 dark:border-brand-gold/40 rounded-2xl p-6 flex flex-col justify-between card-hover shadow-md relative overflow-hidden" data-category="payment helpline">
               <div class="absolute top-0 right-0 bg-brand-gold text-brand-midnight text-[10px] font-extrabold uppercase tracking-widest px-3 py-1 rounded-bl-xl shadow-xs">
